@@ -1,0 +1,20 @@
+{
+  "name": "lxml",
+  "package": "lxml",
+  "version": "1.0.0",
+  "title": "مكتبة lxml — معالجة XML و HTML للغة APL",
+  "description": "معالجة XML و HTML. كلمات عربية للغة APL تلف حزمة lxml.",
+  "entry": "lxml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lxml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lxml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lxml"
+}
